@@ -516,7 +516,7 @@
                         </label>
 
                         <p><span>Valor del lote:</span> <span><span id="cBase">0</span> USD</span></p>
-                        <p><span>Valor (x1400):</span> <span>$<span id="cCost">0</span></span></p>
+                        <p><span>Valor (x1430):</span> <span>$<span id="cCost">0</span></span></p>
                         <p><span>Fees + Envío:</span> <span>$<span id="cFee">0</span></span></p>
                         <!-- Línea dinámica para el extra de 4000w -->
                         <p id="extraShippingRow" style="display: none;"><span>Extra del envío caro:</span> <span>+$<span id="cExtraShipping">0</span></span></p>
@@ -559,7 +559,7 @@
             alert("Por favor, ingresá un valor mayor a 0");
             return;
         }
-        const itemCost = baseValue * 1400;
+        const itemCost = baseValue * 1430;
         let fee = 0;
 
         if (baseValue < 30) {
